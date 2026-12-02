@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Manrope', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+    --ivory-main: #F8F5EF;
+    --champagne-alt: #EFE7DA;
+    --cream-card: #FFFCF7;
+    --espresso-text: #292821;
+    --taupe-muted: #82796D;
+    --champagne-border: #E4D9C9;
+    --antique-gold: #B39460;
+    --forest-teal: #315C55;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    color: var(--espresso-text);
+    background-color: #060E1C;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono, .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.atmosphere-shell {
+  background-color: #060E1C;
+  background-image:
+    radial-gradient(65% 55% at 10% 8%, rgba(20, 184, 166, 0.14) 0%, rgba(20, 184, 166, 0) 65%),
+    radial-gradient(55% 50% at 88% 12%, rgba(37, 99, 235, 0.18) 0%, rgba(37, 99, 235, 0) 68%),
+    radial-gradient(60% 50% at 70% 92%, rgba(13, 148, 136, 0.12) 0%, rgba(13, 148, 136, 0) 70%),
+    linear-gradient(155deg, #050D1A 0%, #09172C 48%, #0C213B 100%);
+}
+
+.ivory-surface {
+  background-color: #F8F5EF;
+  background-image:
+    radial-gradient(65% 55% at 92% 10%, rgba(179, 148, 96, 0.06) 0%, rgba(179, 148, 96, 0) 65%),
+    radial-gradient(55% 45% at 8% 85%, rgba(49, 92, 85, 0.04) 0%, rgba(49, 92, 85, 0) 65%);
+}
+
+.champagne-surface {
+  background-color: #EFE7DA;
+  background-image:
+    radial-gradient(60% 55% at 12% 18%, rgba(255, 252, 247, 0.55) 0%, rgba(255, 252, 247, 0) 70%),
+    radial-gradient(55% 50% at 88% 82%, rgba(179, 148, 96, 0.08) 0%, rgba(179, 148, 96, 0) 68%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
